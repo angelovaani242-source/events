@@ -1,0 +1,6 @@
+# Actual event
+(FAST_EVENT_DESCIPTION)
+## Overview
+(DETAILED_EVENT_DESCRIPTION)
+## How to participate
+(PARTICIPATION_WAY)
